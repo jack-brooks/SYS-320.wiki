@@ -1,3 +1,3 @@
 Welcome to the SYS-320 wiki!
-- [[Notes]]
+- [[Notes-W2]]
 - [[Lab 2]]
