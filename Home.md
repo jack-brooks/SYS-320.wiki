@@ -6,4 +6,3 @@ Welcome to the SYS-320 wiki!
 
 ## Labs
 - [[Week1Lab]]
-- [[Week4Lab]]
