@@ -78,3 +78,4 @@ This can also be used in a line of text:
 ```
 echo "The sum of $1 and $2 is (($1+$2))"
 ```
+<img width="483" height="259" alt="{340F5390-547F-4760-87D3-4B542F8E2B80}" src="https://github.com/user-attachments/assets/68d4e2c2-b52d-4fd3-8d05-f1e1c7cea6dd" />
