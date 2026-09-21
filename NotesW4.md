@@ -34,3 +34,19 @@ To give just the owner execute permissions:<br>
 * filename="~/course/project"    
 
 To access a variable we use `$<variable_name>`<br>
+
+## Functions
+Syntax
+```
+function_name() {
+commands
+}
+```
+
+Function with variable:
+```
+greet(){
+echo "Hello, $1"
+}
+```
+To call this function: greet Claire
