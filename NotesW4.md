@@ -50,3 +50,13 @@ echo "Hello, $1"
 }
 ```
 To call this function: greet Claire
+
+# Math function
+To call a math function, you must use double paratheses:<br>
+```
+echo $(($1+$2))
+```
+This can also be used in a line of text:
+```
+echo "The sum of $1 and $2 is (($1+$2))"
+```
