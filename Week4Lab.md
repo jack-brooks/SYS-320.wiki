@@ -1,3 +1,4 @@
+- [[Home]]
 # Script Writing
 To declare a variable:<br>
 ```
