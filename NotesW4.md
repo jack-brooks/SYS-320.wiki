@@ -1,0 +1,36 @@
+- [[Home]]
+# Scripts
+### Basic Script format
+```
+<shebang>
+<commands>
+<comments>
+
+#!/bin/bash
+# commented out line
+echo "My first bash script!"
+```
+
+## Script permissions
+To give execute permissions:<br>
+`chmod +x project.sh`
+      * This gives execute permissions to owner AND group
+
+To give everyone execute permissions:<br>
+`chmod a +x project.sh`
+
+To give just the owner execute permissions:<br>
+`chmod u +x project.sh`
+
+| `bash <scriptname>` | `./<path to script`|
+|-|-|
+| Forces bash to run script | shebang line dictates which shell is run|
+| Only read permission is necessary | execute is needed | 
+
+## Variables
+* Alias for a data store<br>
+
+**To create:** `Variablename=value`<br>
+* filename="~/course/project"    
+
+To access a variable we use `$<variable_name>`<br>
