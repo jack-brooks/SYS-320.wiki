@@ -1,3 +1,4 @@
+- [[Home]]
 ## Scripting
 **Script example:**
 
