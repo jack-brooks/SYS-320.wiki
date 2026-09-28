@@ -19,3 +19,54 @@ echo "$dir $f"
 * Exit status is from 0-255 indicating success or failure
 * 0 = Successful
 
+## True/False
+* True's built in value is 0
+* False's built in value is 1
+* If you echo the status of tru/false, it will echo the respective value (0 or 1)
+
+## test command
+* ls equivalent to []
+* Command to display command status 
+* Returns exit status 0 when the expression is true
+* Returns exit status 1 when expression is false
+
+### test syntax
+```
+integer2 [test] integer2
+```
+
+### Integer expressions
+| test | function |
+|-|-|
+-lt | less than
+-gt | greater than
+-eq | equal to
+-ne | not equal to
+-ge | greater than or equal to
+-le | less than or equal to
+
+### File expressions
+| test | function |
+|-|-|
+-d file | file exists and is in a directory
+-e file | file exists
+-f file | file exists and is regular
+-G file | File exists and is owned by effective group
+-L file | File is a symbolic link
+-r file | file exists and is readable
+-x file | file exists and is executable
+
+
+### String expressions
+| test | function |
+|-|-|
+-n string | Length > 0
+-z | Length is 0
+string1 = string2 | strings are equal
+string1 != string2 | strings are inequal
+string1 > string2 | string1 sorts after string2
+string1 < string2 | string1 sorts before string2
+string | string is not null
+string1 =~ regex | string1 is matched by the extended regular expression
+
+* < and > must be put in "" to prevent redirection
