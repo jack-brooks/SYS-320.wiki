@@ -98,3 +98,32 @@ string1 =~ regex | comparing a string to a regular expression
 ### Does user have execute permissions?
 * If yes, allow execute script command
 * If user does not have permissions, print permission denied
+
+## Coding Branch
+Syntax
+```
+if [[Boolean expression]]; then
+   <branch command>
+fi
+```
+
+Syntax 2
+```
+if [[ condition1 ]; then
+   # commands if true
+elif [ condition2 ]; then
+   # command if true
+else 
+   # command if no conditions met
+fi
+```
+
+Examples
+1. 
+```
+curr_dir=$(pwd)
+target="/home/courses"
+if [[ $curr_dir == $target ]] 
+echo "in target directory"
+fi
+```
