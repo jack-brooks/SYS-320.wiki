@@ -76,8 +76,8 @@ Syntax
 -z | Length is 0
 string1 = string2 | strings are equal
 string1 != string2 | strings are inequal
-string1 > string2 | string1 sorts after string2
-string1 < string2 | string1 sorts before string2
+string1 > string2 | string1 is greater than string2
+string1 < string2 | string1 is less than string2
 string | string is not null
 string1 =~ regex | comparing a string to a regular expression
 
