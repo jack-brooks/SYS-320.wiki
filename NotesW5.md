@@ -22,7 +22,8 @@ echo "$dir $f"
 ## True/False
 * True's built in value is 0
 * False's built in value is 1
-* If you echo the status of tru/false, it will echo the respective value (0 or 1)
+* If you echo the status of true/false, it will echo the respective value (0 or 1)
+* Check by entering "echo $?"
 
 ## test command
 * ls equivalent to []
