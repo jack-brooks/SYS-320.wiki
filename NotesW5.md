@@ -85,3 +85,16 @@ string1 =~ regex | comparing a string to a regular expression
 * Contains 0 or more words (\w*) and contains "low"
 
 * < and > must be put in "" to prevent redirection
+
+# Branching
+### Does Directory exist?
+* If yes, print "Does not exist"
+* If no, print the file contents
+
+### If file empty?
+* IF yes, delete, and move to next command
+* If no, move to next command
+
+### Does user have execute permissions?
+* If yes, allow execute script command
+* If user does not have permissions, print permission denied
