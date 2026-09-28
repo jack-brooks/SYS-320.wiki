@@ -26,7 +26,7 @@ echo "$dir $f"
 * Check by entering "echo $?"
 
 ## test command
-* ls equivalent to []
+* Equivalent to [[ ]]
 * Command to display command status 
 * Returns exit status 0 when the expression is true
 * Returns exit status 1 when expression is false
