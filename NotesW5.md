@@ -99,7 +99,7 @@ string1 =~ regex | comparing a string to a regular expression
 * If yes, allow execute script command
 * If user does not have permissions, print permission denied
 
-## Coding Branch
+## Coding Branches
 Syntax
 ```
 if [[Boolean expression]]; then
@@ -115,6 +115,21 @@ elif [ condition2 ]; then
    # command if true
 else 
    # command if no conditions met
+fi
+```
+
+Syntax 3
+```
+if [ condition1 ]; then
+    if [[ condition2 ]; then
+       # command if condition 1 and 2 are met
+    elif [ condition2 ]; then
+       # command if conditions 1 and 3 are met
+    else 
+      # command if no condition 1 is met and condition 2 and 3 are not
+    fi
+else 
+    # command if no conditions met
 fi
 ```
 
