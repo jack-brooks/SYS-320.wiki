@@ -54,6 +54,7 @@ integer2 [test] integer2
 -G file | File exists and is owned by effective group
 -L file | File is a symbolic link
 -r file | file exists and is readable
+-w file | file exists and is writable
 -x file | file exists and is executable
 
 
