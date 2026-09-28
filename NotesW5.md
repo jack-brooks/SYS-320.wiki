@@ -30,12 +30,13 @@ echo "$dir $f"
 * Returns exit status 0 when the expression is true
 * Returns exit status 1 when expression is false
 
-### test syntax
+### Integer expressions
+Syntax
 ```
-integer2 [test] integer2
+[[ integer2 [test] integer2 ]]
 ```
 
-### Integer expressions
+
 | test | function |
 |-|-|
 -lt | less than
@@ -46,19 +47,28 @@ integer2 [test] integer2
 -le | less than or equal to
 
 ### File expressions
+Syntax
+```
+[[ [test] file ]]
+```
+
 | test | function |
 |-|-|
--d file | file exists and is in a directory
--e file | file exists
--f file | file exists and is regular
--G file | File exists and is owned by effective group
--L file | File is a symbolic link
--r file | file exists and is readable
--w file | file exists and is writable
--x file | file exists and is executable
+-d | file exists and is in a directory
+-e | file exists
+-f | file exists and is regular
+-G | File exists and is owned by effective group
+-L | File is a symbolic link
+-r | file exists and is readable
+-w | file exists and is writable
+-x | file exists and is executable
 
 
 ### String expressions
+Syntax
+```
+[[ $string1 [test] $string2 ]]
+```
 | test | function |
 |-|-|
 -n string | Length > 0
