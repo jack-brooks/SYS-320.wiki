@@ -81,5 +81,6 @@ string | string is not null
 string1 =~ regex | comparing a string to a regular expression
 
 * Example `[[ $string1 =~ \w*"low" ]]`
+* Contains 0 or more words (\w*) and contains "low"
 
 * < and > must be put in "" to prevent redirection
