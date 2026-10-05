@@ -24,6 +24,25 @@ done
 
 ### Create a for loop that takes a path and prints out all of the executable files in that directory
 ```
-for file in [directory]; do 
+#!/bin/bash
+read -p "Enter path for script: " $path
+
+for file in "$path"/*; do 
 if [[ -f "$file" && -x "$file" ]]; then
-echo "$file"; fi; done
+echo "$file"; 
+fi; 
+done
+```
+
+### Create a for loop that takes 6 integers from the command prompt and prints out only the even ones
+```
+#!/bin/bash
+
+for int in "$@"; do 
+   if [[ $((int % 2)) -eq 0 ]]; then 
+   echo "$int is even.";
+   fi;
+done
+```
+* `$@` means all command line arguments 
+* `%` as a math function takes the remainder of dividing the two numbers
