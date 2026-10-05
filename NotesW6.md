@@ -89,3 +89,25 @@ until [[ $i -gt $limit]]; do
 done
 ```
 
+### Exiting a Loop
+## Continue 
+* Continue exits the current iteration and continues to the next
+* Break exits the loop entirely 
+Example:
+```
+for i in {1..7}; do
+   if [[ &1 eq 4 ]]; then
+      continue 
+   fi
+   echo "$i"
+done
+```
+
+### Array
+Array syntax:
+```
+array=(item1 item2 item3 item4 ... item10)
+
+#calling in a for loop:
+for item in "${array[@]}"; do...
+```
