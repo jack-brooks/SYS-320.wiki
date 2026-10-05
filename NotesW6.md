@@ -3,7 +3,7 @@
 ### for 
 * Iterates a predetermined number of times
 * Bash supports C-style loops as well
-   * `for (int i; i < n; i++);`
+   * `for (i; i < n; i++);`
 ### while 
 * Iterates through commands while some condition becomes false
 ### until
