@@ -10,7 +10,8 @@
 * Iterates through commands while some condition becomes true
 * Similar to do-while but waits for a different change
 
-## Syntax
+# Execution
+## for loop
 ```
 for <variable> in <list>; do 
    commands
@@ -48,3 +49,15 @@ done
 ```
 * `$@` means all command line arguments 
 * `%` as a math function takes the remainder of dividing the two numbers
+
+## while loop
+* To initialize i, put `$i=1` before your loop
+* To change i, put `((++i))` after your commands
+Example:
+```
+i=1
+while $i -lt 8; do 
+   echo "$i";
+   ((i++));
+done
+```
