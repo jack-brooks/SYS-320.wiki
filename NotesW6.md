@@ -77,14 +77,15 @@ done;
 ```
 
 ## until loop
-### Output the 12 timestables
+### Output multiples of 12
 ```
 #!/bin/bash
 
 i=1
 limit=12
 until [[ $i -gt $limit]]; do
-   echo "$i * 12 = $(($i=12))";
+   echo "$i * 12 = $(($i*12))";
    ((i++))
 done
 ```
+
