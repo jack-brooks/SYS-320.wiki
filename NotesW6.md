@@ -53,7 +53,7 @@ done
 ## while loop
 * To initialize i, put `$i=1` before your loop
 * To change i, put `((++i))` after your commands
-Example:
+<br>Example:
 ```
 i=1
 while $i -lt 8; do 
@@ -93,7 +93,7 @@ done
 ## Continue 
 * Continue exits the current iteration and continues to the next
 * Break exits the loop entirely 
-Example:
+<br>Example:
 ```
 for i in {1..7}; do
    if [[ &1 eq 4 ]]; then
