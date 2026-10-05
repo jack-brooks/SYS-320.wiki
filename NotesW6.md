@@ -61,3 +61,30 @@ while $i -lt 8; do
    ((i++));
 done
 ```
+
+### Write a while loop that prints out positive integers beginning with 1, checking after each print to see if the user wants to continue printing values
+```
+#!/bin/bash
+
+i=1
+$answer="Y"
+
+while [[ $answer == "Y" ]]; do
+   echo "$i";
+   ((i++));
+   read -p "Do you want to continue(Y/N)? " answer;
+done;
+```
+
+## until loop
+### Output the 12 timestables
+```
+#!/bin/bash
+
+i=1
+limit=12
+until [[ $i -gt $limit]]; do
+   echo "$i * 12 = $(($i=12))";
+   ((i++))
+done
+```
