@@ -2,6 +2,8 @@
 ## Types of Loops in Bash
 ### for 
 * Iterates a predetermined number of times
+* Bash supports C-style loop
+   * `for (int i; i < n; i++);`
 ### while 
 * Iterates through commands while some condition becomes false
 ### until
