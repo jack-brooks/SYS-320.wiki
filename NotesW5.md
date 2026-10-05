@@ -63,6 +63,7 @@ Syntax
 -r | file exists and is readable
 -w | file exists and is writable
 -x | file exists and is executable
+-s | size is not 0 (empty)
 
 
 ### String expressions
