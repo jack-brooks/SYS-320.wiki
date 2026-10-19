@@ -22,12 +22,12 @@ Symbol | Matches | Example | Sample Match
 [A-Z] | A character in the range from A to Z | [a-z] [0-9] | a, b, c, d, 1, 2, 3
 
 ### Quantifiers
-Symbol | Meaning | Example | Matches
+| Symbol | Meaning | Example | Matches | 
 | - | - | - | - |
-. | Any single character in common regex tools | c.t | cat, cot
-* | Zero or more times | ab*C | ac, abbc, abbbbbbbbc
-+ | One or more | [0-9]+ | 8, 45, 6790, 0011010
-? | Zero or more preceding item | colou?r | color, colour
-{n} | exactly n times | [0-9]{3} | 563, 222, 091
-{n,} | At least n times | A{2,} | AA, AAAA, AAAAAAA
-{m,n} Between m and n (inclusive) times | [0-9]{2,4} | 12, 123, 1234
+`.` | Any single character in common regex tools | c.t | cat, cot
+`*` | Zero or more times | ab*C | ac, abbc, abbbbbbbbc
+`+` | One or more | [0-9]+ | 8, 45, 6790, 0011010
+`?` | Zero or more preceding item | colou?r | color, colour
+`{n}` | exactly n times | [0-9]{3} | 563, 222, 091
+`{n,}` | At least n times | A{2,} | AA, AAAA, AAAAAAA
+`{m,n}` | Between m and n (inclusive) times | [0-9]{2,4} | 12, 123, 1234
