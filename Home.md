@@ -5,6 +5,7 @@ Welcome to the SYS-320 wiki!
 - [[NotesW4]]
 - [[NotesW5]]
 - [[NotesW6]]
+- [[NotesW8]]
 
 ## Labs
 - [[Week1Lab]]
