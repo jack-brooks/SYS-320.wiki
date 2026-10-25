@@ -11,7 +11,7 @@
 Symbol | Meaning | Example
 | - | - | - |
 ^ | Beginning of a line or string | ^Error
-& | End of a line or string  | failed$
+& | End of a line or string  | failed&
 
 ### Bracket Expressions and Character Classes
 Symbol | Matches | Example | Sample Match
